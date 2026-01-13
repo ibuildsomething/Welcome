@@ -14,7 +14,7 @@ I'm a mechanical engineering student at Northeastern University graduating in 20
 Capstone project: a low-cost temperature and humidity-controlled chamber for microscopy research. Features SHT40 sensors, PID control, custom 3D-printed valves, and a modular hot-swap dehumidifier design. Built for under $1K vs $18K+ commercial alternatives.
 
 ### [Smart Desk Buddy](https://github.com/ibuildsomething/Smart-desk-buddy)
-An expressive desk companion with animated OLED eyes, reactive sounds, and articulated servo arms. Uses ESP32 for control and ESP32-CAM for presence detection. Responds to proximity and touch with a slightly grumpy personality.
+An expressive desk companion with animated OLED eyes, reactive sounds, and articulated servo arms. Uses ESP32 for control and ESP32-CAM for presence detection. Responds to proximity and touch.
 
 ### [Photogrammetry Doorstop](https://github.com/ibuildsomething/Photogrammetry-Doorstop)
 A 3D-printed doorstop created from a full-body photogrammetry scan using MIT.nano's 120-camera Lenscloud scanner. Designed to look like I'm holding the door open for the CAMD makerspace.
