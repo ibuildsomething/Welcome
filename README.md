@@ -4,7 +4,8 @@ I'm a mechanical engineering student at Northeastern University graduating in 20
 
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evita-shein-846408261)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:es02647@gmail.com)
+
+📧 es02647@gmail.com
 
 ## 💻 Tech Stack
 
@@ -22,7 +23,7 @@ I'm a mechanical engineering student at Northeastern University graduating in 20
 ![Autodesk](https://img.shields.io/badge/Inventor-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
 
 **Hardware**
 
@@ -30,6 +31,9 @@ I'm a mechanical engineering student at Northeastern University graduating in 20
 ![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
 **Fabrication:** FDM/SLA 3D printing, laser cutting, soldering, PCB design
+
+## 📚 Relevant Coursework
+Capstone Design, Thermodynamics, Mechanics of Materials, Statics, Measurement & Analysis, Material Science, Electrical Engineering Lab, ME Design
 
 ## 🔧 Projects
 
